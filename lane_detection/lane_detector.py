@@ -1,5 +1,5 @@
 """
-lane_utils.py
+lane_detector.py
 차선 인식용 유틸 함수들 (ROI, 히스토그램, 시각화)
 """
 

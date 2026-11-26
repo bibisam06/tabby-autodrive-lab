@@ -28,6 +28,7 @@ def main():
         detector.camera.start()
         logging.info("카메라 시작 완료")
 
+        # 모터 제어는 팀원 담당(drive_model.py). 차선·센서 판단만 단독 테스트하기 위해 호출을 주석 처리함
         while True:
             # 1) 카메라 프레임 획득
             frame = detector.camera.capture_frame()
