@@ -2,11 +2,11 @@
     카메라 초기화 및 설정 코드 파일 입니다.
 '''
 import cv2
-from picamera2 import picamera2
+from picamera2 import Picamera2
 
 class CameraManager:
     def __init__(self, resolution=(640, 480), fps=15, exposure_time=10000, colour_gains=(1.5, 1.5)):
-        self.picam2 = picamera2()
+        self.picam2 = Picamera2()
         self.config = self.picam2.create_preview_configuration(
             main={"format": "BGR888", "size": resolution},
             controls={"FrameRate": fps}
